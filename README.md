@@ -7,16 +7,16 @@
 
 # CURRENTLY USING:
 
-# [Rena NM](https://files.catbox.moe/3p9j3g.osk)
+# [Rena NM](https://ryoyamadaskins.s-ul.eu/SgKrhnkG)
 ![](https://files.catbox.moe/105pwa.jpg)
 
-# [Rena NM no trail](https://files.catbox.moe/0eurk6.osk)
+# [Rena NM no trail](https://ryoyamadaskins.s-ul.eu/KzZf5ART)
 ![](https://osu.ppy.sh/ss/20105750/9cd4)
 
-# [Rena DT](https://files.catbox.moe/n8ysmy.osk)
+# [Rena DT](https://ryoyamadaskins.s-ul.eu/lHgWw73m)
 ![](https://osu.ppy.sh/ss/20105752/8f65)
 
-# [splitty edit (for low ar reading)](https://files.catbox.moe/p165u6.osk)
+# [splitty edit (for low ar reading)](https://ryoyamadaskins.s-ul.eu/NGiiJjN1)
 ![](https://osu.ppy.sh/ss/20105753/859e)
 
 
