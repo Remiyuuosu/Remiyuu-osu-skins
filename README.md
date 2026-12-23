@@ -8,13 +8,13 @@
 # CURRENTLY USING:
 
 # [Hanyuu NM](https://drive.google.com/file/d/1g-rmQS9LNQUOsfKy0_ykKQy-l6NEvIlL/view?usp=sharing)
-![](https://ryoyamadaskins.s-ul.eu/ScyE2xVn)
+![](https://files.catbox.moe/bog5l3.jpg)
 
 # [Rena HD](https://drive.google.com/file/d/1N9QMCWNDVjv5gT6k0OSfNjng1q-Ks-Bt/view?usp=sharing)
-![](https://ryoyamadaskins.s-ul.eu/SenLaiLQ)
+![](https://files.catbox.moe/bz706i.jpg)
 
 # [Rika DT](https://drive.google.com/file/d/1GFq4cKF3fdk7svVCJI5V2SyCPv-v6ajn/view?usp=sharing)
-![](https://ryoyamadaskins.s-ul.eu/4kIgSVdU)
+![](https://files.catbox.moe/pnk3l1.jpg)
 
 # [splitty edit (for low ar reading)](https://ryoyamadaskins.s-ul.eu/NGiiJjN1)
 ![](https://osu.ppy.sh/ss/20105753/859e)
