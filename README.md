@@ -7,6 +7,21 @@
 
 # CURRENTLY USING:
 
+# [Hanyuu NM](https://drive.google.com/file/d/1g-rmQS9LNQUOsfKy0_ykKQy-l6NEvIlL/view?usp=sharing)
+![](https://ryoyamadaskins.s-ul.eu/ScyE2xVn)
+
+# [Rena HD](https://drive.google.com/file/d/1N9QMCWNDVjv5gT6k0OSfNjng1q-Ks-Bt/view?usp=sharing)
+![](https://ryoyamadaskins.s-ul.eu/SenLaiLQ)
+
+# [Rika DT](https://drive.google.com/file/d/1GFq4cKF3fdk7svVCJI5V2SyCPv-v6ajn/view?usp=sharing)
+![](https://ryoyamadaskins.s-ul.eu/4kIgSVdU)
+
+# [splitty edit (for low ar reading)](https://ryoyamadaskins.s-ul.eu/NGiiJjN1)
+![](https://osu.ppy.sh/ss/20105753/859e)
+
+
+# OLDER SKINS (not really using)
+
 # [Rena NM](https://ryoyamadaskins.s-ul.eu/SgKrhnkG)
 ![](https://files.catbox.moe/105pwa.jpg)
 
@@ -15,12 +30,6 @@
 
 # [Rena DT](https://ryoyamadaskins.s-ul.eu/lHgWw73m)
 ![](https://osu.ppy.sh/ss/20105752/8f65)
-
-# [splitty edit (for low ar reading)](https://ryoyamadaskins.s-ul.eu/NGiiJjN1)
-![](https://osu.ppy.sh/ss/20105753/859e)
-
-
-# OLDER SKINS (not really using)
 
 # [Tendou Kei DT (rafis)](https://ryoyamadaskins.s-ul.eu/ynEKTqYh)
 ![](https://ryoyamadaskins.s-ul.eu/rDnHF8Fh)
