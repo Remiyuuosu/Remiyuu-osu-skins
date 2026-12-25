@@ -4,17 +4,21 @@
 ### if a skin is not on here its prob wip or i just havent put it in here yet
 ### also 99% of these are just rafis, aristia, and monko edits
 
+## LAST UPDATED 12/25/2026
 
 # CURRENTLY USING:
 
-# [Hanyuu NM](https://drive.google.com/file/d/1g-rmQS9LNQUOsfKy0_ykKQy-l6NEvIlL/view?usp=sharing)
-![](https://files.catbox.moe/bog5l3.jpg)
+# [Hanyuu NM](https://drive.google.com/file/d/1AGaid1hUKz6_QS6EHrMg48Sg5lYZyYT2/view?usp=drive_link)
+![](https://files.catbox.moe/qw3caz.jpg)
 
-# [Rena HD](https://drive.google.com/file/d/1N9QMCWNDVjv5gT6k0OSfNjng1q-Ks-Bt/view?usp=sharing)
-![](https://files.catbox.moe/bz706i.jpg)
+# [Rena HD](https://drive.google.com/file/d/1r1ShMMoBx5OagRk6kaIpMNPJCR_hNWID/view?usp=drive_link)
+![](https://files.catbox.moe/klmgzc.jpg)
 
-# [Rika DT](https://drive.google.com/file/d/1GFq4cKF3fdk7svVCJI5V2SyCPv-v6ajn/view?usp=sharing)
-![](https://files.catbox.moe/pnk3l1.jpg)
+# [Rika DT](https://drive.google.com/file/d/1V1T_WLERbEjm4SF6JyoS14H1ZdJvBGN7/view?usp=drive_link)
+![](https://files.catbox.moe/tnucfk.jpg)
+
+# [Rika DT 2 (triplestack)](https://drive.google.com/file/d/1SIMzc38ArvO-Yw57418gbRYslqEcUhxv/view?usp=drive_link)
+![](https://files.catbox.moe/4jqfq3.jpg)
 
 # [splitty edit (for low ar reading)](https://ryoyamadaskins.s-ul.eu/NGiiJjN1)
 ![](https://osu.ppy.sh/ss/20105753/859e)
